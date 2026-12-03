@@ -8,7 +8,7 @@ Short geography videos about India and the world, with Hindi voiceovers and on-s
 - Scripts with sources: [scripts.md](scripts.md)
 - Video files: [videos/](videos/)
 
-## Videos (17 so far)
+## Videos (18 so far)
 
 | # | Title | Duration | Link |
 |---|---|---|---|
@@ -28,6 +28,7 @@ Short geography videos about India and the world, with Hindi voiceovers and on-s
 | 14 | Brasília: Brazil's new capital (1960) | 0:27 | [Watch](videos/script14-brasilia.mp4) |
 | 15 | Naypyidaw: Myanmar's capital moved (2005) | 0:27 | [Watch](videos/script15-naypyidaw.mp4) |
 | 16 | Lakshadweep: India's smallest UT, coral islands | 0:26 | [Watch](videos/script16-lakshadweep.mp4) |
+| 17 | Brahmaputra: son of Brahma | 0:27 | [Watch](videos/script17-brahmaputra.mp4) |
 | 18 | Indus: how 'India' got its name | 0:21 | [Watch](videos/script18-indus.mp4) |
 
 More videos are added as they are finished.
